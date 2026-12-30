@@ -72,3 +72,15 @@ Basic syntax:
 
 Example:
 `rsync -avz --partial --progress /Users/ags419/Documents/Code/liveCoding/ aaron-sherwood.com:/home/aaronsherwood/aaron-sherwood.com/class_website`
+
+### curl
+`curl <URL> --output <FILENAME>`
+
+### python simple server
+`python3 -m http.server 8000`
+
+### youtube download
+Basic:
+`yt-dlp -t mp4 https://vimeo.com/1257852973/cefcc3d78c`
+With Cookies:
+`yt-dlp -t mp4 --cookies-from-browser "firefox:~/Library/Application Support/zen/Profiles" "https://vimeo.com/1257852973/cefcc3d78c"`
